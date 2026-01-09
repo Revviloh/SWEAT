@@ -1,0 +1,1 @@
+export async function fetchShareASale(_category: string) { return []; }

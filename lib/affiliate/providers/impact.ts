@@ -1,0 +1,1 @@
+export async function fetchImpact(_category: string) { return []; }
